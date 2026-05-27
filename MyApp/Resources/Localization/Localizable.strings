@@ -1,0 +1,120 @@
+/* Localizable.strings
+   English */
+
+/* Common UI Elements */
+"app.title" = "MyApp";
+"button.ok" = "OK";
+"button.cancel" = "Cancel";
+"button.save" = "Save";
+"button.delete" = "Delete";
+"button.edit" = "Edit";
+"button.close" = "Close";
+"button.next" = "Next";
+"button.back" = "Back";
+"button.logout" = "Logout";
+"button.login" = "Login";
+"button.register" = "Register";
+"button.retry" = "Retry";
+
+/* Errors */
+"error.network" = "Network error. Please check your connection.";
+"error.server" = "Server error. Please try again later.";
+"error.validation" = "Invalid data entered.";
+"error.unauthorized" = "Unauthorized access.";
+"error.notfound" = "Resource not found.";
+"error.generic" = "An error occurred.";
+
+/* Validation */
+"validation.email.invalid" = "Invalid email address.";
+"validation.password.weak" = "Password is too weak.";
+"validation.password.mismatch" = "Passwords do not match.";
+"validation.username.taken" = "Username already taken.";
+"validation.field.required" = "This field is required.";
+
+/* Loading & Status */
+"status.loading" = "Loading...";
+"status.saving" = "Saving...";
+"status.deleting" = "Deleting...";
+"status.success" = "Operation completed successfully.";
+"status.empty" = "No data available.";
+
+/* Navigation */
+"tab.home" = "Home";
+"tab.users" = "Users";
+"tab.settings" = "Settings";
+"tab.profile" = "Profile";
+
+/* Settings */
+"settings.notifications" = "Notifications";
+"settings.language" = "Language";
+"settings.theme" = "Theme";
+"settings.darkmode" = "Dark Mode";
+"settings.about" = "About";
+"settings.version" = "Version";
+"settings.privacy" = "Privacy";
+"settings.terms" = "Terms";
+
+/* Messages */
+"message.welcome" = "Welcome to MyApp!";
+"message.logout.confirm" = "Are you sure you want to logout?";
+"message.delete.confirm" = "Are you sure you want to delete?";
+/* Localizable.strings
+   Italian (it) */
+
+/* Common UI Elements */
+"app.title" = "MyApp";
+"button.ok" = "OK";
+"button.cancel" = "Annulla";
+"button.save" = "Salva";
+"button.delete" = "Elimina";
+"button.edit" = "Modifica";
+"button.close" = "Chiudi";
+"button.next" = "Avanti";
+"button.back" = "Indietro";
+"button.logout" = "Esci";
+"button.login" = "Accedi";
+"button.register" = "Registrati";
+"button.retry" = "Riprova";
+
+/* Errors */
+"error.network" = "Errore di rete. Verifica la connessione.";
+"error.server" = "Errore del server. Riprova più tardi.";
+"error.validation" = "I dati inseriti non sono validi.";
+"error.unauthorized" = "Accesso non autorizzato.";
+"error.notfound" = "Risorsa non trovata.";
+"error.generic" = "Si è verificato un errore.";
+
+/* Validation */
+"validation.email.invalid" = "Email non valida.";
+"validation.password.weak" = "Password troppo debole.";
+"validation.password.mismatch" = "Le password non corrispondono.";
+"validation.username.taken" = "Nome utente già in uso.";
+"validation.field.required" = "Questo campo è obbligatorio.";
+
+/* Loading & Status */
+"status.loading" = "Caricamento...";
+"status.saving" = "Salvataggio...";
+"status.deleting" = "Eliminazione...";
+"status.success" = "Operazione completata.";
+"status.empty" = "Nessun dato disponibile.";
+
+/* Navigation */
+"tab.home" = "Home";
+"tab.users" = "Utenti";
+"tab.settings" = "Impostazioni";
+"tab.profile" = "Profilo";
+
+/* Settings */
+"settings.notifications" = "Notifiche";
+"settings.language" = "Lingua";
+"settings.theme" = "Tema";
+"settings.darkmode" = "Modalità scura";
+"settings.about" = "Informazioni";
+"settings.version" = "Versione";
+"settings.privacy" = "Privacy";
+"settings.terms" = "Condizioni";
+
+/* Messages */
+"message.welcome" = "Benvenuto in MyApp!";
+"message.logout.confirm" = "Sei sicuro di voler uscire?";
+"message.delete.confirm" = "Sei sicuro di voler eliminare?";

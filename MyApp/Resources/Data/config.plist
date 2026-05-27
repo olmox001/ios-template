@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>app</key>
+	<dict>
+		<key>name</key>
+		<string>MyApp</string>
+		<key>version</key>
+		<string>1.0.0</string>
+		<key>build</key>
+		<string>1</string>
+	</dict>
+	<key>api</key>
+	<dict>
+		<key>baseURL</key>
+		<string>https://api.example.com</string>
+		<key>timeout</key>
+		<integer>30</integer>
+		<key>retryCount</key>
+		<integer>3</integer>
+	</dict>
+	<key>features</key>
+	<dict>
+		<key>betaFeaturesEnabled</key>
+		<false/>
+		<key>analyticsEnabled</key>
+		<true/>
+		<key>crashReportingEnabled</key>
+		<true/>
+	</dict>
+</dict>
+</plist>

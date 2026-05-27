@@ -1,0 +1,43 @@
+name: MyApp
+options:
+  bundleIdPrefix: com.mycompany
+targets:
+  MyApp:
+    type: application
+    platform: iOS
+    deploymentTarget: "17.0"
+    sources:
+      - path: MyApp
+        excludes:
+          - "Tools/**"
+          - "Resources/Data/**"
+          - "**/README.md"       
+          - "**/*.md"
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.mycompany.MyApp
+        TARGETED_DEVICE_FAMILY: "1" # iPhone
+        DEVELOPMENT_TEAM: "" # For local building and testing
+        IPHONEOS_DEPLOYMENT_TARGET: "17.0"
+        SWIFT_VERSION: "6.0"
+        GENERATE_INFOPLIST_FILE: true
+        CODE_SIGNING_ALLOWED: NO
+        INFOPLIST_KEY_UILaunchScreen_Generation: true
+        INFOPLIST_KEY_UISupportedInterfaceOrientations: "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown"
+        INFOPLIST_KEY_UIRequiresFullScreen: false
+        OTHER_SWIFT_FLAGS: "-suppress-warnings"
+        ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOLS: true
+        ASSETCATALOG_COMPILER_GENERATE_ASSET_SYMBOLS: true
+      debug:
+        INFOPLIST_KEY_CFBundleDisplayName: "MyApp (Debug)"
+        PRODUCT_BUNDLE_IDENTIFIER: com.mycompany.MyApp.debug
+        SWIFT_ACTIVE_COMPILATION_CONDITIONS: "DEBUG"
+        SWIFT_OPTIMIZATION_LEVEL: "-Onone"
+        GCC_OPTIMIZATION_LEVEL: "0"
+      release:
+        INFOPLIST_KEY_CFBundleDisplayName: "MyApp"
+        PRODUCT_BUNDLE_IDENTIFIER: com.mycompany.MyApp
+        SWIFT_COMPILATION_MODE: "wholemodule"
+        SWIFT_OPTIMIZATION_LEVEL: "-O"
+        GCC_OPTIMIZATION_LEVEL: "s"
+        DEBUG_INFORMATION_FORMAT: "dwarf-with-dsym"

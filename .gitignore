@@ -1,0 +1,37 @@
+# Xcode
+build/
+*.xcarchive
+*.xcodeproj
+*.xcworkspace
+*.pbxuser
+*.perspective
+*.perspectivev3
+*.mode1v3
+*.mode2v3
+xcuserdata/
+xcshareddata/
+
+# Build artifacts
+*.ipa
+*.app
+DerivedData/
+*.oxs
+
+# Dependencies
+*.DS_Store
+Pods/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+
+# IDE
+.vscode/
+.idea/
+
+# Misc
+*.log
+temp/
+
